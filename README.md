@@ -1,3 +1,5 @@
+> This repository was originally VerisimLLC/draw-steel-codex. It has now been made private; this is a reupload for community posterity. This copy was pulled on the 12th of December 2026 at 08:15am GMT. It does not contain the commits made after that point, and thus still contains ClaudeBridge, as well as the commit disabling Claude attribution lines.
+
 # Draw Steel Codex
 
 This repository is the Lua source code for the **Draw Steel Codex** -- the implementation of
